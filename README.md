@@ -25,17 +25,15 @@ Damaged teeth.
  The challenge we propose will particularly focus on point 1, i.e. the teeth position and shape variation across subjects. With the extension of available data in the mid and long term, the other points will also be addressed in further editions of the challenge.
 
 
-## Licensing and Commercial Use
+## Dataset License and Commercial Use
 
 The Teeth3DS dataset is made available for non-commercial research and educational purposes under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)  [licence](https://creativecommons.org/licenses/by-nc-nd/4.0/).
 
-Commercial use requires a separate licence. Organisations and companies interested in using Teeth3DS for commercial research, development, training or evaluation of commercial AI models, or integration into commercial products and services may request a commercial licence.
+**Commercial use requires a separate license.** Organisations and companies interested in using Teeth3DS for commercial research, development, training or evaluation of commercial AI models, or integration into commercial products and services may request a commercial licence.
 
 We are open to licensing Teeth3DS for commercial use under separate terms, subject to the applicable rights and the scope of the proposed use.
 
 For commercial licensing enquiries, please contact [contact@udini.ai](mailto:contact@udini.ai)
-
-
 
 ## Citing us
 ```
