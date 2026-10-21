@@ -25,8 +25,19 @@ Damaged teeth.
  The challenge we propose will particularly focus on point 1, i.e. the teeth position and shape variation across subjects. With the extension of available data in the mid and long term, the other points will also be addressed in further editions of the challenge.
 
 
-## Citing us
+## Licensing and Commercial Use
 
+The Teeth3DS dataset is made available for non-commercial research and educational purposes under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)  [licence](https://creativecommons.org/licenses/by-nc-nd/4.0/).
+
+Commercial use requires a separate licence. Organisations and companies interested in using Teeth3DS for commercial research, development, training or evaluation of commercial AI models, or integration into commercial products and services may request a commercial licence.
+
+We are open to licensing Teeth3DS for commercial use under separate terms, subject to the applicable rights and the scope of the proposed use.
+
+For commercial licensing enquiries, please contact [contact@udini.ai](mailto:contact@udini.ai)
+
+
+
+## Citing us
 ```
 @article{ben20233dteethseg,
 title={3DTeethSeg'22: 3D Teeth Scan Segmentation and Labeling Challenge},
@@ -44,10 +55,6 @@ year={2022}
 ```
 
 ## Dataset details
-### License
-
-The data is provided under the [CC BY-NC-ND 4.0 License](https://creativecommons.org/licenses/by-nc-nd/4.0/)
-
 ### Data
 A total of 1800 3D intra-oral scans have been collected for 900 patients covering their upper and lower jaws separately. 
 
@@ -110,9 +117,9 @@ F1=2*(precision * recall)/(precision+recall)
 | OS       |    |      0.7845      |     0.9693       |        0.8940     | 0.8826     |             |
 | Chompers |    |        0.6242     |         0.8886    |   0.8795         | 0.7974     |             |
 
-## License 
-The rest of this repository is under the [MIT License](https://choosealicense.com/licenses/mit/).
 
 ## Contact
-For queries and issues not fit for a github issue, please email [Achraf Ben Hamadou](mailto:achraf.benhamadou@crns.rnrt.tn) .
+For commercial licensing enquiries, please contact [contact@udini.ai](mailto:contact@udini.ai)
+
+For other queries and issues not fit for a github issue, please email [Achraf Ben Hamadou](mailto:achraf.benhamadou@crns.rnrt.tn).
 
